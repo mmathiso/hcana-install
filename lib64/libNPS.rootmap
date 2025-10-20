@@ -1,0 +1,29 @@
+{ decls }
+namespace Decoder {  }
+
+[ libNPS.so ]
+# List of selected classes
+class Decoder::VLDModule
+class Decoder::VTPModule
+class THcNPSAnalyzer
+class THcNPSApparatus
+class THcNPSArray
+class THcNPSCalorimeter
+class THcNPSCluster
+class THcNPSCoinTime
+class THcNPSConfigEvtHandler
+class THcNPSSecondaryKine
+class THcNPSShowerHit
+class THcNPSTrackInfo
+header VLDModule.h
+header VTPModule.h
+header THcNPSAnalyzer.h
+header THcNPSApparatus.h
+header THcNPSArray.h
+header THcNPSCalorimeter.h
+header THcNPSCluster.h
+header THcNPSCoinTime.h
+header THcNPSConfigEvtHandler.h
+header THcNPSSecondaryKine.h
+header THcNPSShowerHit.h
+header THcNPSTrackInfo.h

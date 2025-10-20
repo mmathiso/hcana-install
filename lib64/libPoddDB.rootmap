@@ -1,0 +1,11 @@
+{ decls }
+namespace Podd {  }
+
+[ libPoddDB.so ]
+# List of selected classes
+class Podd::Textvars
+header Textvars.h
+# List of selected namespaces
+namespace Podd
+# List of selected vars
+var gHaTextvars
